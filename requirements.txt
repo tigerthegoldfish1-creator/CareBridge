@@ -1,0 +1,4 @@
+streamlit>=1.50
+faster-whisper
+gTTS
+requests
